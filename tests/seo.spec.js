@@ -35,13 +35,13 @@ test('pages with a description set a meta description tag, others fall back to t
 
     const home = readFileSync(resolve(DIST, 'index.html'), 'utf8')
     expect(home).toContain(
-        '<meta name="description" content="Hi, I\'m Emma Azelborn. I\'m a songwriter, dancer, and musician.">'
+        '<meta name="description" content="Hi, I’m Emma Azelborn. I’m a songwriter, dancer, and musician.">'
     )
 })
 
 test('every song page sets a lyric-based meta description, not the site default', async () => {
     const songFiles = await glob('songs/*/index.html', { cwd: DIST })
-    const genericDescription = "Hi, I'm Emma Azelborn. I'm a songwriter, dancer, and musician."
+    const genericDescription = 'Hi, I’m Emma Azelborn. I’m a songwriter, dancer, and musician.'
 
     expect(songFiles.length).toBeGreaterThan(0)
     for (const file of songFiles) {
