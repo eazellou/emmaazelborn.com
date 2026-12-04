@@ -4,7 +4,7 @@ composer: Emma Azelborn
 released:
     - project: circle-songs-vol-ii
       bandcampTrackId: '4247583798'
-description: "our shining scales protect their sails! / we're the dragons of kilpatrick"
+description: 'our shining scales protect their sails! / we’re the dragons of kilpatrick'
 ---
 
 we are the glinting gilded girls who heard the calling sea
@@ -17,7 +17,7 @@ chorus:
 beware! beware! our teeth and claws!
 beware! beware! our fiery jaws!
 our shining scales protect their sails!
-we're the dragons of kilpatrick
+we’re the dragons of kilpatrick
 
 a wicked storm came rushing in when the tide was low
 a stranded crew beyond the rocks had nowhere they could go

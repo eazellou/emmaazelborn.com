@@ -8,7 +8,7 @@ description: 'hear his rat sash! clatter clack clack!'
 all rats heed what I say
 for I have faced notorious **Jack Black**
 a man with teeth, a fearless ratter
-he's their queen's rat catcher
+he’s their queen’s rat catcher
 
 _chorus:_
 hear his rat sash!
@@ -43,9 +43,9 @@ _chorus_
 
 go now and warn of his ways
 the rat destroyer notorious **Jack Black**
-poisoned pockets, he won't hurry
-if he's caught you, death is mercy
+poisoned pockets, he won’t hurry
+if he’s caught you, death is mercy
 
 _chorus_
 
-[Jack Black was Queen Victoria's rat catcher, a very eccentric man](https://dl.tufts.edu/teiviewer/parent/5x21ts300/chapter/c1s5)
+[Jack Black was Queen Victoria’s rat catcher, a very eccentric man](https://dl.tufts.edu/teiviewer/parent/5x21ts300/chapter/c1s5)

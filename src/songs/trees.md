@@ -9,8 +9,8 @@ description: 'houses can be made, but trees have to grow'
 
 you walk down broken tree-lined streets
 piles of bark and branches up to your ears
-the neighbor's roof has fallen in
-no one spared from damage, it's more than you feared
+the neighbor’s roof has fallen in
+no one spared from damage, it’s more than you feared
 
 _chorus:_
 houses can be made, but trees have to grow
