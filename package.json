@@ -10,10 +10,10 @@
         "serve": "PROD=0 eleventy --serve",
         "build": "PROD=1 eleventy",
         "blog": "node scripts/blog.mjs",
-        "lint": "npm run lint:js && npm run lint:md && npm run lint:quotes",
+        "lint": "npm run lint:js && npm run lint:md && npm run lint:typography",
         "lint:js": "eslint .",
         "lint:md": "markdownlint .",
-        "lint:quotes": "node scripts/lint-quotes.mjs",
+        "lint:typography": "node scripts/lint-typography.mjs",
         "format": "prettier --write .",
         "format:check": "prettier --check ."
     },

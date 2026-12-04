@@ -20,7 +20,7 @@ fi
 prose_files=$(echo "$staged_files" | grep -E '^src/.*\.(md|njk)$')
 
 if [ -n "$prose_files" ]; then
-    echo "$prose_files" | xargs node scripts/lint-quotes.mjs || status=1
+    echo "$prose_files" | xargs node scripts/lint-typography.mjs || status=1
 fi
 
 if [ -n "$prettier_files" ]; then

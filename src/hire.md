@@ -47,7 +47,7 @@ I love helping folks connect through singing, whether they’re seasoned social 
 >
 > What stood out most to me was how welcoming and inclusive her leadership felt. Whether someone was a lifelong folk singer or brand new, Emma created a space where everyone could participate fully and authentically. Her sessions were educational without feeling rigid, joyful without feeling performative, and rooted in the spirit of folk music and community. I would consider myself lucky to attend any other camp or event she helps lead.
 >
-> \- Emily McFadden, FolkMadness 2026
+> — Emily McFadden, FolkMadness 2026
 
 <figure class="hire-photo">
     <img src="/static/images/swing-into-summer.JPG" alt="Leading harmony singing at Swing Into Summer at Pinewoods Dance Camp" eleventy:widths="800">
@@ -66,13 +66,13 @@ I offer private music lessons, in person in Boston, MA or remotely. I teach song
 
 > Emma has deep knowledge and experience with song writing and how to work collaboratively in the song editing process. In minutes, she helped me rework the lyrical arrangement of a song in a way in which I felt really heard and understood. Working with Emma, I suddenly understood more deeply the trade-offs in the artistic choices I was making and why—to push my song over the finish line and launch it more confidently into the world.
 >
-> \- Aaron Marcus
+> — Aaron Marcus
 
 <!-- -->
 
 > I’ve gotten Emma’s feedback on both the songs I’ve written. On one, her feedback on the draft led to a major rewrite, and on the other, she showed me a small tweak I could make to clarify what the song was about. In both cases talking to Emma made my songs better and helped them get from draft to finished form.
 >
-> \- Alex Ellis
+> — Alex Ellis
 
 ## Software
 

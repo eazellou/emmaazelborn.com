@@ -10,9 +10,9 @@ description: |
 
     In summer 2021, we went to a cabin for a week to sing together. We left Wisconsin a week later with these tracks written and recorded, which became a beautifully earnest EP.  
 
-    Emma Azelborn - Vocals, Uke, Winds  
-    [Lena Sutter][] - Vocals, Guitar, Bass, Banjo, Fiddle, Shaker  
-    Regan Wang - Vocals, Guitar, Bass, Fiddle, Cajon 
+    Emma Azelborn: Vocals, Uke, Winds  
+    [Lena Sutter][]: Vocals, Guitar, Bass, Banjo, Fiddle, Shaker  
+    Regan Wang: Vocals, Guitar, Bass, Fiddle, Cajon 
 
     [Lena Sutter]: https://lenasutter.com/
 bandcampID: '3966217537'
