@@ -3,6 +3,8 @@ title: Midnight Pizza
 released:
     - project: circle-songs
       bandcampTrackId: '3449868315'
+    - project: pickin-and-grinnin
+      bandcampTrackId: '1748589716'
 composer: Emma Azelborn
 description: 'we know what we are wanting / midnight, midnight pizza'
 ---
