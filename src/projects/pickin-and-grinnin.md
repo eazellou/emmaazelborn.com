@@ -6,6 +6,7 @@ summary: 'We wanted to capture the feeling of friends jamming, the live magic an
 description: 'In early 2026, I gathered a few folks to play these four original songs together. We put up a couple mics in Kurt and Melissa''s living room and had a fun afternoon. We wanted to capture the feeling of friends jamming, the live magic and mistakes that make folk music in community so special. The title track, Pickin'' and Grinnin'', was written for my grandpa who always says "we should do some pickin'' and grinnin''". I love strumming along with him and hope some of that magic of playing music together comes through in this EP.'
 bandcampID: '1860933553'
 bandcampUrl: '/album/pickin-and-grinnin'
+songLink: 'https://album.link/us/i/6842011087'
 songs:
     - title: Mr. Goxx
       lyricsUrl: /songs/mr-goxx
