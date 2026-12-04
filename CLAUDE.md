@@ -12,7 +12,7 @@ npm run lint:typography -- --fix  # Fix quotes, dashes and ellipses in prose
 npm run format     # Auto-format with Prettier
 ```
 
-No test suite — verify changes by running `serve` and checking the browser.
+`npm test` builds the site and runs Playwright smoke tests in `tests/` (CI runs them too). Also verify visible changes by running `serve` and checking the browser.
 
 Always run `npm run lint && npm run format:check` before finalizing any changes. If `format:check` fails, run `npm run format` to auto-fix.
 
