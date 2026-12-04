@@ -13,7 +13,7 @@ We dance, we dance together
 And the hall remembers when we dance
 
 In this hall, we swing our partners
-etc...
+etc…
 
 stomp our feet
 play the fiddle

@@ -20,7 +20,7 @@ There’s no way to guarantee you won’t get injured while social dancing, but 
 
 ### It requires significant shoulder mobility
 
-Many dancers – especially older dancers and dancers with shoulder injuries – cannot rotate their shoulder enough to reach the small of their back[^2]. I often notice dancers who cannot get into the position for a courtesy turn or promenade during beginner workshops. Contra’s intergenerational nature is important to me. I don’t like that one of the basic figures requires a range of motion that older adults commonly lose.
+Many dancers—especially older dancers and dancers with shoulder injuries—cannot rotate their shoulder enough to reach the small of their back[^2]. I often notice dancers who cannot get into the position for a courtesy turn or promenade during beginner workshops. Contra’s intergenerational nature is important to me. I don’t like that one of the basic figures requires a range of motion that older adults commonly lose.
 
 ### It invites connection near the small of the back
 
@@ -30,9 +30,9 @@ The small of the back is an intimate location. There are people I’m comfortabl
 
 I’ve spent the last few months avoiding the teapot hold, offering skater’s during promenades and courtesy turns, and it’s gone really well.
 
-In teapot hold, the most important connection point is _the hands in front_. That connection is unchanged when switching to skater’s - the hands in front are in the same place as before. Because this is the most crucial connection mechanically, where weight is primarily shared, the location of the secondary hands is less impactful on the success of the overall figure. If it connects, great! If it doesn’t, no biggie, you are still dancing. And in my experience, offering skater’s clearly in front usually connects just fine.
+In teapot hold, the most important connection point is _the hands in front_. That connection is unchanged when switching to skater’s—the hands in front are in the same place as before. Because this is the most crucial connection mechanically, where weight is primarily shared, the location of the secondary hands is less impactful on the success of the overall figure. If it connects, great! If it doesn’t, no biggie, you are still dancing. And in my experience, offering skater’s clearly in front usually connects just fine.
 
-Occasionally, it doesn’t go perfectly. Sometimes people don’t notice, so we connect one-handed and continue dancing. In one case, a person was confused thinking I was offering a twirl they didn’t recognize. But most of the time, it just works. Both experienced and new dancers roll with the difference just fine. New dancers are a bit overwhelmed with so many new-to-them things on the floor, so one more thing isn’t a big deal - they’re already primarily reacting in the moment anyways. An offer of holding hands is clear and they connect in the obvious way without issue. More experienced dancers are used to following the unexpected, and have often seen skater’s hold before, so adjust easily.
+Occasionally, it doesn’t go perfectly. Sometimes people don’t notice, so we connect one-handed and continue dancing. In one case, a person was confused thinking I was offering a twirl they didn’t recognize. But most of the time, it just works. Both experienced and new dancers roll with the difference just fine. New dancers are a bit overwhelmed with so many new-to-them things on the floor, so one more thing isn’t a big deal—they’re already primarily reacting in the moment anyways. An offer of holding hands is clear and they connect in the obvious way without issue. More experienced dancers are used to following the unexpected, and have often seen skater’s hold before, so adjust easily.
 
 I was worried at first that always offering skater’s would mean more lower back touches, as people put their hand there out of habit and my hand wouldn’t be able to catch theirs. In practice, this hasn’t been the case; if anything it has slightly decreased because I’m so clearly inviting connection in front instead.
 

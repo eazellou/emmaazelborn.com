@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-// Enforces curly apostrophes and quotation marks (’ ‘ “ ”) instead of
-// straight ones (' ") in prose.
+// Enforces typographic punctuation in prose:
+//   - curly apostrophes and quotation marks (’ ‘ “ ”), not straight ones (' ")
+//   - unspaced em dashes (word—word), not hyphens, double hyphens or spaced dashes
+//   - an ellipsis character (…), not three periods
 //
 // Usage:
-//   node scripts/lint-quotes.mjs [--fix] [files...]
+//   node scripts/lint-typography.mjs [--fix] [files...]
 //
 // With no files, checks every .md and .njk file under src/. Code — fenced and
 // inline code, Nunjucks tags, HTML tags, <script>/<style> blocks, URLs and YAML
@@ -113,6 +115,25 @@ function findReplacements(text, isMarkdown) {
             index += length
         }
     }
+    return [...found, ...findDashesAndEllipses(masked)].sort((a, b) => a.index - b.index)
+}
+
+// Spaced hyphens, double hyphens and spaced en/em dashes between words become
+// an unspaced em dash; three periods become an ellipsis. A dash that starts a
+// line (a list item) is left alone.
+function findDashesAndEllipses(masked) {
+    const found = []
+    // A blockquote attribution ("> - Name") uses a spaced em dash ("> — Name").
+    for (const m of masked.matchAll(/(?<=^[ \t]*>[ \t]*)(?:\\?--?|–)(?= )/gm)) {
+        found.push({ index: m.index, length: m[0].length, char: '—' })
+    }
+    const dash = /(?<=[^\s|>.!?])(?: +\\?(?:--?|–|—) +|--|(?<=\S)–(?=\S))(?=[^\s|])/g
+    for (const m of masked.matchAll(dash)) {
+        found.push({ index: m.index, length: m[0].length, char: '—' })
+    }
+    for (const m of masked.matchAll(/(?<!\.)\.\.\.(?!\.)/g)) {
+        found.push({ index: m.index, length: 3, char: '…' })
+    }
     return found
 }
 
@@ -141,7 +162,7 @@ for (const file of files) {
             out = out.slice(0, index) + char + out.slice(index + length)
         }
         writeFileSync(file, out)
-        console.log(`${file}: fixed ${offsets.length} quote(s)`)
+        console.log(`${file}: fixed ${offsets.length} problem(s)`)
         continue
     }
 
@@ -155,7 +176,7 @@ for (const file of files) {
 
 if (problems) {
     console.error(
-        `\n${problems} straight quote(s) found. Run \`npm run lint:quotes -- --fix\` to fix.`
+        `\n${problems} typography problem(s) found. Run \`npm run lint:typography -- --fix\` to fix.`
     )
     process.exit(1)
 }

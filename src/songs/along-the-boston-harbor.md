@@ -14,12 +14,12 @@ There’s boats and ships galore
 And we say hi and pass them by
 On our way to the North Shore**
 
-We saw...
+We saw…
 Commercial Wharf with the counting house!
 **Commercial Wharf with the counting house!**
 
 **And
-...
+…
 And Long Wharf, the longest wharf!!**
 
 _on each repeat, add the next wharf going towards north shore:_
@@ -42,7 +42,7 @@ There’s boats and ships galore
 And we say hi and pass them by
 On our way to the North Shore**
 
-We saw...
+We saw…
 Commercial Wharf with the counting house!
 **Commercial Wharf with the counting house!**
 
@@ -50,7 +50,7 @@ Commercial Wharf with the counting house!
 
 _chorus_
 
-We saw...
+We saw…
 Lewis Wharf with the granite stores!
 **Lewis Wharf with the granite stores!**
 
@@ -59,7 +59,7 @@ And Long Wharf, the longest wharf!!**
 
 _chorus_
 
-We saw...
+We saw…
 Sargents Wharf with the cold storage!
 **Sargents Wharf with the cold storage!**
 
@@ -69,7 +69,7 @@ And Long Wharf, the longest wharf!!**
 
 _chorus_
 
-We saw...
+We saw…
 Union Wharf with the steamships!
 **Union Wharf with the steamships!**
 
@@ -80,7 +80,7 @@ And Long Wharf, the longest wharf!!**
 
 _chorus_
 
-We saw...
+We saw…
 Lincoln Wharf with the power plant!
 **Lincoln Wharf with the power plant!**
 
@@ -92,7 +92,7 @@ And Long Wharf, the longest wharf!!**
 
 _chorus_
 
-We saw...
+We saw…
 Battery Wharf with the sea wall!
 **Battery Wharf with the sea wall!**
 

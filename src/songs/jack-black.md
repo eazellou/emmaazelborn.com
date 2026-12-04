@@ -14,10 +14,10 @@ _chorus:_
 hear his rat sash!
 clatter clack clack!
 rat ratatat!
-stay back...
-... scatter fast
-stay back...
-... scatter fast
+stay back…
+… scatter fast
+stay back…
+… scatter fast
 Jack Black is on the attack
 
 here, my tail, his ferrets bit it off

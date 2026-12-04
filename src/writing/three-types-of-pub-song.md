@@ -60,7 +60,7 @@ Some rules of thumb:
 - Pickupable songs are basically always a safe choice. They get the energy up and help everyone feel connected to the music and to each other
 - Maybe don’t lead another challenging song right after a challenging song. It takes a lot of brain to try to sing a challenging song, and likely not everyone was able to sing along, so usually the room wants something easier that everyone can join afterwards
 - If you want to lead a challenging song (possibly you’re dreaming of making it standard at your sing), do it at a moment when the energy is good, folks are warmed up, and a pickupable song just happened.
-- Be aware of too many standard songs in a row \- the energy in the room might be high because they’re beloved songs for folks in the know, but a newcomer can start feeling discouraged if they keep not being able to join in
+- Be aware of too many standard songs in a row—the energy in the room might be high because they’re beloved songs for folks in the know, but a newcomer can start feeling discouraged if they keep not being able to join in
 - If you notice several standard and/or challenging songs in a row, consider leading a pickupable song to help keep everyone included
 - When choosing a song to lead at an unfamiliar sing, be aware if a song in your repertoire is standard at your usual sing and might not be known in a new place. It’s totally fine to ask eg “do folks here know Santa Georgia?” and have a pickupable song in your back pocket to pivot to if the answer is no.
 
