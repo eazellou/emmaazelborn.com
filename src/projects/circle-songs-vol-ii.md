@@ -43,7 +43,7 @@ credits: |
     Ian&nbsp;Teare-Thomas,
     Isaac&nbsp;Sarek&nbsp;Banner,
     Justin&nbsp;Parish,
-    Kevin&nbsp;O'Hara,
+    Kevin&nbsp;O’Hara,
     Kielan&nbsp;Donahue,
     Kurt&nbsp;James&nbsp;Werner,
     Lorraine&nbsp;Fryer,

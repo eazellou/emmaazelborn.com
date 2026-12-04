@@ -4,7 +4,7 @@ released:
     - project: magnolia-sun
       bandcampTrackId: '3891230108'
 composer: Emma Azelborn
-description: "your voice in my ear, it is almost like you're here"
+description: 'your voice in my ear, it is almost like you’re here'
 ---
 
 you sang a song to me when I cried on the phone
@@ -19,7 +19,7 @@ you danced around with me
 
 I love to call with you when we have nothing to say
 I love to call with you when we leave it on all day
-your voice in my ear, it is almost like you're here
+your voice in my ear, it is almost like you’re here
 I love to call with you
 
 you sang a song to me when I cried on the phone

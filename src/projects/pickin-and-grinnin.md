@@ -1,9 +1,9 @@
 ---
-title: Pickin' and Grinnin'
+title: Pickin’ and Grinnin’
 date: 2026-12-04
 image: /static/images/pickin-and-grinnin.jpg
 summary: 'An EP capturing live takes from an afternoon living room jam of four original songs'
-description: 'In early 2026, I gathered a few folks to play these four original songs together. We put up a couple mics in Kurt and Melissa''s living room and had a fun afternoon. We wanted to capture the feeling of friends jamming, the live magic and mistakes that make folk music in community so special. The title track, Pickin'' and Grinnin'', was written for my grandpa who always says "we should do some pickin'' and grinnin''". I love strumming along with him and hope some of that magic of playing music together comes through in this EP.'
+description: 'In early 2026, I gathered a few folks to play these four original songs together. We put up a couple mics in Kurt and Melissa’s living room and had a fun afternoon. We wanted to capture the feeling of friends jamming, the live magic and mistakes that make folk music in community so special. The title track, Pickin’ and Grinnin’, was written for my grandpa who always says “we should do some pickin’ and grinnin’”. I love strumming along with him and hope some of that magic of playing music together comes through in this EP.'
 bandcampID: '1860933553'
 bandcampUrl: '/album/pickin-and-grinnin'
 songLink: 'https://album.link/us/i/6842011087'
@@ -14,7 +14,7 @@ songs:
       lyricsUrl: /songs/hen-house-ghost
     - title: Midnight Pizza
       lyricsUrl: /songs/midnight-pizza
-    - title: Pickin' and Grinnin'
+    - title: Pickin’ and Grinnin’
       lyricsUrl: /songs/pickin-and-grinnin
 credits: |
     Emma Azelborn: Lead Vocals  

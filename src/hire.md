@@ -41,7 +41,7 @@ I record, edit, and mix music, backed by a degree in audio engineering from the 
 
 ## Song leading
 
-I love helping folks connect through singing, whether they're seasoned social folk singers or brand new to the tradition. I lead singing sessions and workshops, have a repertoire of songs to share with singers of all ability levels, and facilitate community led singing.
+I love helping folks connect through singing, whether they’re seasoned social folk singers or brand new to the tradition. I lead singing sessions and workshops, have a repertoire of songs to share with singers of all ability levels, and facilitate community led singing.
 
 > Emma’s song sessions at FolkMadness were one of the absolute highlights of the weekend. Through song, she managed to carry the room through the full range of human emotion. We laughed until we cried, then actually cried, learned brand new songs, and rediscovered some old favorites reimagined.
 >
@@ -70,12 +70,12 @@ I offer private music lessons, in person in Boston, MA or remotely. I teach song
 
 <!-- -->
 
-> I've gotten Emma's feedback on both the songs I've written. On one, her feedback on the draft led to a major rewrite, and on the other, she showed me a small tweak I could make to clarify what the song was about. In both cases talking to Emma made my songs better and helped them get from draft to finished form.
+> I’ve gotten Emma’s feedback on both the songs I’ve written. On one, her feedback on the draft led to a major rewrite, and on the other, she showed me a small tweak I could make to clarify what the song was about. In both cases talking to Emma made my songs better and helped them get from draft to finished form.
 >
 > \- Alex Ellis
 
 ## Software
 
-I have a decade of experience as a software engineer in the music industry. I was the tech lead for iZotope Ozone, and most recently worked for Adobe Podcast. Software that enables musicians to be creative, to bring their music to life and realize the sound in their head in the real world, is my passion. I'm currently in between software roles and looking for new opportunities.
+I have a decade of experience as a software engineer in the music industry. I was the tech lead for iZotope Ozone, and most recently worked for Adobe Podcast. Software that enables musicians to be creative, to bring their music to life and realize the sound in their head in the real world, is my passion. I’m currently in between software roles and looking for new opportunities.
 
-Here's my [resume](/static/documents/emma-azelborn-resume.pdf) and my [LinkedIn](https://www.linkedin.com/in/emmaazelborn/). [Get in touch](/contact) if you think I'd be a good fit at your company.
+Here’s my [resume](/static/documents/emma-azelborn-resume.pdf) and my [LinkedIn](https://www.linkedin.com/in/emmaazelborn/). [Get in touch](/contact) if you think I’d be a good fit at your company.

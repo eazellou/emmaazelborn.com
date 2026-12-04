@@ -7,13 +7,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm run serve      # Dev server at http://localhost:8080 (PROD=0, no cache)
 npm run build      # Production build to dist/ (PROD=1, 1d cache)
-npm run lint       # Run JS (eslint) + Markdown (markdownlint) linting
+npm run lint       # Run JS (eslint) + Markdown (markdownlint) + curly-quote linting
+npm run lint:quotes -- --fix  # Convert straight quotes/apostrophes in prose to curly ones
 npm run format     # Auto-format with Prettier
 ```
 
 No test suite — verify changes by running `serve` and checking the browser.
 
 Always run `npm run lint && npm run format:check` before finalizing any changes. If `format:check` fails, run `npm run format` to auto-fix.
+
+## Typography — curly quotes in prose
+
+Prose in `src/**/*.md` and `src/**/*.njk` (including front matter) uses curly apostrophes and quotation marks (’ ‘ “ ”), never straight ones (' "). `scripts/lint-quotes.mjs` enforces this and skips code (Nunjucks tags, HTML attributes, scripts, inline/fenced code, URLs, YAML delimiters). Type straight quotes freely and run `npm run lint:quotes -- --fix`.
 
 ## URL stability — never break deployed URLs
 

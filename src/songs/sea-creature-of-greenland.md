@@ -6,7 +6,7 @@ released:
 composer: Emma Azelborn
 document: /static/documents/cetaceans sex and sea serpents.pdf
 documentTitle: Cetaceans, Sex and Sea Serpents
-documentCaption: 'Paxton, Knatterud & Hedley''s 2005 paper re-examining the Egede accounts of the 1734 "most dreadful monster" sighting off the coast of Greenland.'
+documentCaption: 'Paxton, Knatterud & Hedley’s 2005 paper re-examining the Egede accounts of the 1734 “most dreadful monster” sighting off the coast of Greenland.'
 description: 'the sea creature of Greenland / most dreadful and monstrously big'
 ---
 
@@ -25,8 +25,8 @@ Most dreadful and monstrously big
 
 Oh it truly was a magnificent beast
 So curving and floppy, a king of the sea
-It rose up above the ship's yard arm
-And excitedly waved to the sea men's alarm
+It rose up above the ship’s yard arm
+And excitedly waved to the sea men’s alarm
 
 Every port, the sailors would spread the word
 A serpent of gobsmacking, glorious girth
@@ -34,6 +34,6 @@ With every retelling it doubled in scale
 And then old Willie whaler caught wind of the tale
 
 Old Willie he knew what the whales would do
-When they'd see a whale they wanted to woo
-They'd float on their backs, put it all on display
+When they’d see a whale they wanted to woo
+They’d float on their backs, put it all on display
 Oh yes, inviting that whale to play

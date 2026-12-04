@@ -2,7 +2,7 @@
 title: Along the Boston Harbor
 composer: Emma Azelborn
 voiceMemo: along the Boston harbor full.m4a
-description: "along the Boston harbor / there's boats and ships galore"
+description: 'along the Boston harbor / there’s boats and ships galore'
 ---
 
 _intro:_
@@ -10,7 +10,7 @@ We saw Long Wharf, the longest wharf
 
 _chorus:_
 **Along the Boston Harbor
-There's boats and ships galore
+There’s boats and ships galore
 And we say hi and pass them by
 On our way to the North Shore**
 
@@ -38,7 +38,7 @@ We saw Long Wharf, the longest wharf
 
 _chorus:_
 **Along the Boston Harbor
-There's boats and ships galore
+There’s boats and ships galore
 And we say hi and pass them by
 On our way to the North Shore**
 

@@ -17,6 +17,12 @@ if [ -n "$md_files" ]; then
     echo "$md_files" | xargs npx markdownlint || status=1
 fi
 
+prose_files=$(echo "$staged_files" | grep -E '^src/.*\.(md|njk)$')
+
+if [ -n "$prose_files" ]; then
+    echo "$prose_files" | xargs node scripts/lint-quotes.mjs || status=1
+fi
+
 if [ -n "$prettier_files" ]; then
     echo "$prettier_files" | xargs npx prettier --check || status=1
 fi

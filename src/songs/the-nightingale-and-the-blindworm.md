@@ -2,13 +2,13 @@
 title: The Nightingale and the Blindworm
 composer: Emma Azelborn
 voiceMemo: nightingale and blindworm in group.m4a
-description: "I'll build my nest in the linden / I will pierce your eggs"
+description: 'I’ll build my nest in the linden / I will pierce your eggs'
 ---
 
 _nightingale:_
-I'll build my nest in the linden
+I’ll build my nest in the linden
 so high, so high, so high
-you'll never be able to find it
+you’ll never be able to find it
 no matter how hard you try
 
 _blindworm:_

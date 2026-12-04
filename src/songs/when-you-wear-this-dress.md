@@ -14,7 +14,7 @@ when you wear this dress
 when you wear this dress
 know it was worn with love
 
-the fabric softened o'er the years
+the fabric softened o’er the years
 as I washed and hung and wore it anew
 it has pockets hung in the perfect place
 and flowers pink and blue
