@@ -4,6 +4,8 @@ composer: Emma Azelborn
 released:
     - project: circle-songs-vol-ii
       bandcampTrackId: '2745536447'
+    - project: pickin-and-grinnin
+      bandcampTrackId: '96462134'
 description: "I am hen house ghost / maybe someday I'll go home"
 ---
 
