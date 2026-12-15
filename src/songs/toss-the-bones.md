@@ -3,6 +3,8 @@ title: Toss the Bones
 released:
     - project: circle-songs
       bandcampTrackId: '1739601537'
+    - project: toss-the-bones
+      bandcampTrackId: '796320880'
 composer: Emma Azelborn
 description: 'toss the bones high, be steady and small'
 ---
