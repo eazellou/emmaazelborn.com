@@ -17,6 +17,18 @@
             <a href="/songs/">« All Songs</a>
         </p>
         <h2>{{ title }}</h2>
+        {# Credit only collaborators; songs written entirely by Emma need no credit line #}
+        {% set me = "Emma Azelborn" %}
+        {% set lyricsBy = lyricist or composer %}
+        {% if (composer and composer != me) or (lyricsBy and lyricsBy != me) %}
+        <p class="song-credit">
+            {% if not composer or lyricsBy == composer %}
+            Written by {{ lyricsBy }}
+            {% else %}
+            Lyrics by {{ lyricsBy }}, music by {{ composer }}
+            {% endif %}
+        </p>
+        {% endif %}
         {% set releasedWithProjects = (released or []) | selectattr("project") | list %}
         {% if releasedWithProjects | length %}
         <div class="song-projects">

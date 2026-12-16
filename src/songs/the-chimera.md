@@ -3,7 +3,8 @@ title: The Chimera
 released:
     - project: toss-the-bones
       bandcampTrackId: '1845971837'
-composer: Jules Peiperl (lyrics), Emma Azelborn (music)
+composer: Emma Azelborn
+lyricist: Jules Peiperl
 description: 'I am the chimera, it’s fire I breathe'
 ---
 

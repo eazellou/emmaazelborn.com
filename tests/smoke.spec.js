@@ -26,6 +26,15 @@ test('song page renders lyric stanzas and Bandcamp embed when released', async (
     expect(getErrors()).toEqual([])
 })
 
+test('song page credits collaborators but not Emma alone', async ({ page }) => {
+    await page.goto('/songs/the-chimera/')
+    await expect(page.locator('.song-credit')).toHaveText(
+        'Lyrics by Jules Peiperl, music by Emma Azelborn'
+    )
+    await page.goto('/songs/magnolia-sun/')
+    await expect(page.locator('.song-credit')).toHaveCount(0)
+})
+
 test('project page renders Bandcamp embed and tracklist', async ({ page }) => {
     const getErrors = trackPageErrors(page)
     await page.goto('/projects/magnolia-sun/')
