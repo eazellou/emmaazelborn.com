@@ -62,7 +62,10 @@ Songs are Markdown files with lyrics as body content. Key frontmatter fields:
 - `voiceMemo` / `voiceMemoCaption`: filename in `src/static/audio/` for an audio player (shown only when not released)
 - `youtube` / `youtubeCaption`: YouTube URL or 11-char video ID
 - `score`: path to PDF in `src/static/scores/`
-- `composer`: credit line
+- `composer`: who wrote the music (and the lyrics too, unless `lyricist` is set)
+- `lyricist`: who wrote the lyrics, when it’s someone other than `composer`
+
+The song page shows a credit line under the title (“Written by …” or “Lyrics by …, music by …”) only when someone other than Emma Azelborn is credited.
 
 The `lyrics` Nunjucks filter (`eleventy/filters/lyrics.js`) converts the rendered Markdown body into stanza `<div>`s, grouping lines by blank-line separators.
 
