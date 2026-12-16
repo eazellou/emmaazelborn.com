@@ -11,6 +11,7 @@ songs:
     - title: Toss the Bones
       lyricsUrl: /songs/toss-the-bones
     - title: The Chimera
+      lyricsUrl: /songs/the-chimera
 credits: |
     Toss the Bones:  
     Natalie&nbsp;River&nbsp;Banx: Lead Vocal  
